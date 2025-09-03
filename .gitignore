@@ -1,0 +1,19 @@
+# Node.js
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Hardhat
+cache
+artifacts
+coverage
+coverage.json
+hardhat.config.js.bak
+
+# Environment variables
+.env
+
+# IDE & OS files
+.idea
+.vscode
+.DS_Store
